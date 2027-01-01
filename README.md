@@ -12,4 +12,4 @@ An automated bio-image analysis pipeline designed to extract single-cell nuclear
 - **Compact Stroma/Lymphocytes:** 3,665
 - **Median Proximity:** 38.6 µm
 
-![Spatial Analysis](spatial_architecture_figure.png)
+![Spatial Analysis](spatial_architecture.png)
